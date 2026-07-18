@@ -1,0 +1,55 @@
+body{
+    padding: 0px;
+    margin: 0%;
+}
+.box1{
+    border: 2px solid black;
+    height: 100px;
+    text-align: center;   
+}
+.box2{
+    border: 2px solid black;
+    height: 150px;
+}
+.sb{
+    border: 1px solid black;
+    height: 120px;
+    display: inline-block;
+    width: 19%;
+    margin-top: 10px;
+    /* margin-left: 9px; */
+}
+.box3{
+    border: 2px solid black;
+    height: 500px;
+    width: 1517px;
+    display: flex;
+}
+.sbb{
+    border: 1px solid black;
+    
+    height: 500px;
+    
+
+}
+.sb1{
+    width: 250px;
+    margin: 0;
+    padding: 0;
+}
+.sb2{
+    width: 1000px;
+    margin: 0;
+    padding: 0;
+    
+}
+.sb3{
+    width: 250px;
+    margin: 0;
+    padding: 0;
+
+}
+.box4{
+    border: 2px solid black;
+    height: 150px;
+}
